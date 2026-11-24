@@ -1,6 +1,6 @@
 # Kibana: просмотр логов сервисов
 
-Provisioning Kibana для просмотра логов tic-tac-toe: Data View, дашборд `Battles`
+Provisioning Kibana для просмотра логов dodgepoint: Data View, дашборд `Battles`
 и index templates Elasticsearch. Всё хранится как код, чтобы стенд поднимался
 воспроизводимо, а не создавался руками в UI.
 
